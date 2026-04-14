@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
       - name: app1
-        image: joindevops/app1:v1
+        image: ashokdevops123/app1:v1
 ---
 apiVersion: v1
 kind: Service
@@ -52,11 +52,11 @@ metadata:
     alb.ingress.kubernetes.io/scheme: internet-facing
     alb.ingress.kubernetes.io/tags: Environment=dev,Project=roboshop
     alb.ingress.kubernetes.io/target-type: ip
-    alb.ingress.kubernetes.io/group.name: roboshop
+    alb.ingress.kubernetes.io/group.name: roboshop  #same group name points one lb
 spec:
   ingressClassName: alb
   rules:
-  - host: "app1.daws86s.fun"
+  - host: "app1.ashokking.sbs"
     http:
       paths:
       - pathType: Prefix
